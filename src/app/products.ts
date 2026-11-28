@@ -85,4 +85,21 @@ export const PRODUCTS: Product[] = [
     color: '#1e3a8a',
     logo: 'products/serviq.webp',
   },
+  {
+    name: 'LEDGIQ',
+    tag: 'Business Management & Accounting',
+    industry: 'Accounting',
+    purpose: 'Manage business and finances',
+    tagline: 'Smarter Business. Simplified Accounting.',
+    desc: 'An intelligent business management platform that brings sales, purchases, inventory, customers, suppliers, accounting and analytics together in one place. Helping businesses reduce manual work, improve accuracy and make informed decisions.',
+    feats: [
+      'Sales, purchase and inventory management',
+      'Customer and supplier management',
+      'Accounting, receivables and payables',
+      'Business analytics and dashboards',
+      'Centralized, unified business data',
+    ],
+    color: '#4f46e5',
+    logo: 'products/ledgiq.webp',
+  },
 ];

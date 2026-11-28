@@ -41,7 +41,7 @@ export class App {
         v.muted = true;
         v.play().catch(() => this.videoPaused.set(true));
       }
-      const off = [this.cursor(), this.magnetic(), this.tilt(), this.reveal()];
+      const off = [this.magnetic(), this.tilt(), this.reveal()];
       destroyRef.onDestroy(() => off.forEach((f) => f()));
     });
   }
@@ -80,42 +80,6 @@ export class App {
     };
     if (document.readyState === 'complete') done();
     else addEventListener('load', done, { once: true });
-  }
-
-  /** Custom cursor: a dot, an easing ring and a small label (e.g. "Explore") over interactive things. */
-  private cursor(): () => void {
-    const dot = document.querySelector<HTMLElement>('.cursor-dot');
-    const ring = document.querySelector<HTMLElement>('.cursor-ring');
-    const label = document.querySelector<HTMLElement>('.cursor-label');
-    if (!dot || !ring || !label || !matchMedia('(hover:hover) and (pointer:fine)').matches) return () => {};
-    let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my, raf = 0;
-    const move = (e: PointerEvent) => {
-      mx = e.clientX;
-      my = e.clientY;
-      dot.style.transform = `translate(${mx}px,${my}px) translate(-50%,-50%)`;
-    };
-    const over = (e: PointerEvent) => {
-      const t = (e.target as Element).closest?.('[data-hover], .slice, a, button, input, textarea');
-      ring.classList.toggle('hover', !!t);
-      const text = t?.closest('[data-cursor]')?.getAttribute('data-cursor');
-      if (text) label.textContent = text;
-      label.classList.toggle('show', !!text);
-    };
-    const loop = () => {
-      rx += (mx - rx) * 0.16;
-      ry += (my - ry) * 0.16;
-      ring.style.transform = `translate(${rx}px,${ry}px) translate(-50%,-50%)`;
-      label.style.transform = `translate(${rx}px,${ry + 44}px) translate(-50%,-50%)`;
-      raf = requestAnimationFrame(loop);
-    };
-    addEventListener('pointermove', move);
-    addEventListener('pointerover', over);
-    loop();
-    return () => {
-      removeEventListener('pointermove', move);
-      removeEventListener('pointerover', over);
-      cancelAnimationFrame(raf);
-    };
   }
 
   /** Buttons lean towards the pointer. */

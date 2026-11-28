@@ -4,12 +4,12 @@ import { EnquiryService } from '../enquiry.service';
 
 /*
  * DIAL GEOMETRY
- * The products share the top half circle equally (4 products → 45° each). The selected slice pops out
+ * The products share the top half circle equally (5 products → 36° each). The selected slice pops out
  * and the pointer swings round the hub to it.
  */
 const N = PRODUCTS.length;
 const SLOTS = N;
-const STEP = 180 / SLOTS; // 45°
+const STEP = 180 / SLOTS; // 36° with 5 products
 const R_OUT = 460;
 const R_IN = 236;
 const GAP = 0.8;
