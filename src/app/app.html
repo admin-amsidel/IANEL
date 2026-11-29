@@ -99,9 +99,16 @@
         <p class="sub">{{ p.tag }}</p>
         <p>{{ p.desc }}</p>
         <p class="tagline">{{ p.tagline }}</p>
-        <button type="button" class="card-link" data-hover (click)="enquiry.enquire(p.name)">
-          Enquire <span aria-hidden="true">→</span>
-        </button>
+        <div class="card-links">
+          <button type="button" class="card-link" data-hover (click)="enquiry.enquire(p.name)">
+            Enquire <span aria-hidden="true">→</span>
+          </button>
+          @if (p.url) {
+            <a class="card-link" [href]="p.url" target="_blank" rel="noopener" data-hover>
+              Visit site <span aria-hidden="true">↗</span>
+            </a>
+          }
+        </div>
       </article>
     }
   </div>
@@ -186,7 +193,11 @@
   </div>
   <div class="links">
     @for (p of products; track p.name) {
-      <a href="#products" data-hover (click)="go($event, 'products')">{{ p.name }}</a>
+      @if (p.url) {
+        <a [href]="p.url" target="_blank" rel="noopener" data-hover>{{ p.name }}</a>
+      } @else {
+        <a href="#products" data-hover (click)="go($event, 'products')">{{ p.name }}</a>
+      }
     }
     <a href="#contact" data-hover (click)="go($event, 'contact')">Contact</a>
   </div>

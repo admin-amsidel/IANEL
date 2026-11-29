@@ -183,6 +183,8 @@ section.block { padding: 130px 5vw 0; max-width: 1200px; margin: 0 auto; }
 .eco .card-logo { width: 210px; height: auto; margin: 18px 0 4px -8px; position: relative; }
 .eco .sub { color: var(--c); font: 600 15px "Space Grotesk", sans-serif; margin-bottom: 10px; }
 .eco .tagline { margin-top: 14px; flex: 1; }
+.card-links { margin-top: 22px; align-self: flex-start; display: flex; gap: 22px; flex-wrap: wrap; }
+.card-links .card-link { margin-top: 0; }
 .card-link { margin-top: 22px; align-self: flex-start; background: none; border: 0; font: 600 14px "Space Grotesk", sans-serif; color: var(--c); display: inline-flex; gap: 8px; position: relative; padding: 4px 0; }
 .card-link span { transition: transform .4s var(--ease); }
 .card-link:hover span { transform: translateX(5px); }

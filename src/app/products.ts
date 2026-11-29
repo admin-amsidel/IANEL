@@ -14,6 +14,8 @@ export interface Product {
   /** Accent colour used for the dial slice, buttons and highlights while this product is selected. */
   color: string;
   logo: string;
+  /** Live product website. Leave out for products that don't have a site yet. */
+  url?: string;
 }
 
 export const PRODUCTS: Product[] = [
@@ -50,6 +52,7 @@ export const PRODUCTS: Product[] = [
     ],
     color: '#0284c7',
     logo: 'products/moviq.webp',
+    url: 'https://moviq.ianeltechnologies.com/',
   },
   {
     name: 'PEOPIQ',
@@ -67,6 +70,7 @@ export const PRODUCTS: Product[] = [
     ],
     color: '#7c3aed',
     logo: 'products/peopiq.webp',
+    url: 'https://peopiq.ianeltechnologies.com/',
   },
   {
     name: 'SERVIQ',
@@ -101,5 +105,6 @@ export const PRODUCTS: Product[] = [
     ],
     color: '#4f46e5',
     logo: 'products/ledgiq.webp',
+    url: 'https://ledgiq.ianeltechnologies.com/',
   },
 ];

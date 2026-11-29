@@ -79,6 +79,11 @@
         <span>Enquire about {{ current().name }}</span>
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
       </button>
+      @if (current().url; as url) {
+        <a class="btn ghost magnetic" [href]="url" target="_blank" rel="noopener" data-hover>
+          <span>Visit {{ current().name }}</span>
+        </a>
+      }
       <a class="btn ghost magnetic" href="#ecosystem" data-hover><span>All products</span></a>
     </div>
   </div>
