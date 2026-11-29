@@ -23,10 +23,10 @@ npm run build      # static output in dist/ianel-web/browser (host on any static
 ## Contact form email
 
 The form posts from the browser to a form-to-email service that forwards it to
-`info.amsidel@gmail.com` (`CONTACT_EMAIL` in `src/app/contact/contact.ts`).
+`info.ianeltechnologies@gmail.com` (`CONTACT_EMAIL` in `src/app/contact/contact.ts`).
 
 **Recommended setup (fast, reliable):**
-1. Go to https://web3forms.com, enter `info.amsidel@gmail.com` and request an access key.
+1. Go to https://web3forms.com, enter `info.ianeltechnologies@gmail.com` and request an access key.
 2. The key arrives in that inbox. Paste it into `WEB3FORMS_ACCESS_KEY` in `src/app/contact/contact.ts`.
 3. Rebuild.
 

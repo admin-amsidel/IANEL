@@ -5,11 +5,11 @@ The contact form sends the branded email in `enquiry-email.html` through [EmailJ
 ## One-time setup
 
 1. Sign up at https://dashboard.emailjs.com.
-2. **Email Services → Add New Service → Gmail.** Connect `info.amsidel@gmail.com`. Copy the **Service ID**.
+2. **Email Services → Add New Service → Gmail.** Connect `info.ianeltechnologies@gmail.com`. Copy the **Service ID**.
 3. **Email Templates → Create New Template**, then fill in:
    - **Subject:** `{{subject}}`
    - **Content:** click **Edit Content → Code Editor** and paste all of `enquiry-email.html`.
-   - **To Email:** `info.amsidel@gmail.com`
+   - **To Email:** `info.ianeltechnologies@gmail.com`
    - **From Name:** `IANEL website`
    - **Reply To:** `{{email}}` (so hitting Reply answers the visitor)
 

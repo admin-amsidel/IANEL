@@ -3,7 +3,7 @@ import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { EnquiryService } from '../enquiry.service';
 
 /** Where enquiries go. */
-export const CONTACT_EMAIL = 'info.amsidel@gmail.com';
+export const CONTACT_EMAIL = 'info.ianeltechnologies@gmail.com';
 
 /*
  * No backend: the form posts straight from the browser to a form-to-email service.
